@@ -20,7 +20,7 @@
     "@uptick/core": "workspace:*",
     "@uptick/db": "workspace:*",
     "p-limit": "6.2.0",
-    "undici": "8.10.0"
+    "undici": "8.14.1"
   },
   "devDependencies": {
     "@types/node": "22.10.6",
