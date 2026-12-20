@@ -39,7 +39,7 @@
   "devDependencies": {
     "dotenv-cli": "8.0.0",
     "prisma": "6.3.1",
-    "tsx": "4.19.2",
+    "tsx": "4.23.16",
     "typescript": "5.7.3",
     "vitest": "4.1.10"
   }
