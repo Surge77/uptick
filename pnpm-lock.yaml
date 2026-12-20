@@ -13,7 +13,7 @@ importers:
     devDependencies:
       '@commitlint/cli':
         specifier: 19.6.1
-        version: 19.6.1(@types/node@22.10.6)(typescript@5.7.3)
+        version: 19.6.1(@types/node@26.6.12)(typescript@5.7.3)
       '@commitlint/config-conventional':
         specifier: 19.6.0
         version: 19.6.0
@@ -21,8 +21,8 @@ importers:
         specifier: 9.18.0
         version: 9.18.0
       '@types/node':
-        specifier: 22.10.6
-        version: 22.10.6
+        specifier: 26.6.12
+        version: 26.6.12
       eslint:
         specifier: 9.18.0
         version: 9.18.0(jiti@2.6.1)
@@ -49,10 +49,10 @@ importers:
         version: 8.20.0(eslint@9.18.0(jiti@2.6.1))(typescript@5.7.3)
       vite:
         specifier: 7.3.8
-        version: 7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1)
+        version: 7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1)
       vitest:
         specifier: 4.1.10
-        version: 4.1.10(@types/node@22.10.6)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
+        version: 4.1.10(@types/node@26.6.12)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
 
   apps/web:
     dependencies:
@@ -67,10 +67,10 @@ importers:
         version: link:../../packages/db
       next:
         specifier: 16.5.1
-        version: 16.5.1(@types/node@22.10.6)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        version: 16.5.1(@types/node@26.6.12)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       next-auth:
         specifier: 5.0.0-beta.32
-        version: 5.0.0-beta.32(next@16.5.1(@types/node@22.10.6)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)
+        version: 5.0.0-beta.32(next@16.5.1(@types/node@26.6.12)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)
       react:
         specifier: 19.2.8
         version: 19.2.8
@@ -82,8 +82,8 @@ importers:
         version: 4.6.7
     devDependencies:
       '@types/node':
-        specifier: 22.10.6
-        version: 22.10.6
+        specifier: 26.6.12
+        version: 26.6.12
       '@types/react':
         specifier: 19.2.18
         version: 19.2.18
@@ -101,7 +101,7 @@ importers:
         version: 5.7.3
       vitest:
         specifier: 4.1.10
-        version: 4.1.10(@types/node@22.10.6)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
+        version: 4.1.10(@types/node@26.6.12)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
 
   apps/worker:
     dependencies:
@@ -119,8 +119,8 @@ importers:
         version: 8.14.1
     devDependencies:
       '@types/node':
-        specifier: 22.10.6
-        version: 22.10.6
+        specifier: 26.6.12
+        version: 26.6.12
       '@vitest/coverage-v8':
         specifier: 4.1.10
         version: 4.1.10(vitest@4.1.10)
@@ -135,7 +135,7 @@ importers:
         version: 5.7.3
       vitest:
         specifier: 4.1.10
-        version: 4.1.10(@types/node@22.10.6)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
+        version: 4.1.10(@types/node@26.6.12)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
 
   packages/core:
     devDependencies:
@@ -147,7 +147,7 @@ importers:
         version: 5.7.3
       vitest:
         specifier: 4.1.10
-        version: 4.1.10(@types/node@22.10.6)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
+        version: 4.1.10(@types/node@26.6.12)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
 
   packages/db:
     dependencies:
@@ -169,7 +169,7 @@ importers:
         version: 5.7.3
       vitest:
         specifier: 4.1.10
-        version: 4.1.10(@types/node@22.10.6)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
+        version: 4.1.10(@types/node@26.6.12)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
 
 packages:
 
@@ -1147,8 +1147,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/node@22.10.6':
-    resolution: {integrity: sha512-qNiuwC4ZDAUNcY47xgaSuS92cjf8JbSUoaKS77bmLG1rU7MlATVSiw/IlrjtIyyskXBZ8KkNfjK/P5na7rgXbQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/react-dom@19.2.4':
     resolution: {integrity: sha512-Bsc+QHgp+P/F02XDzNCY9jnZNCUuLki36KT7VKrTXXLdHf+vHMNZnW1rVu5DNW/rCK+fya3DATySbLM4yhtKUw==}
@@ -2290,8 +2290,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  undici-types@6.20.0:
-    resolution: {integrity: sha512-Ny6QZ2Nju20vw1SRHe3d9jVu6gJ+4e3+MMpqu7pqE5HT6WsTSlce++GQmK5UXS8mzV8DSYHrQH+Xrf2jVcuKNg==}
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
   undici@8.14.1:
     resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
@@ -2475,11 +2475,11 @@ snapshots:
 
   '@bcoe/v8-coverage@1.0.2': {}
 
-  '@commitlint/cli@19.6.1(@types/node@22.10.6)(typescript@5.7.3)':
+  '@commitlint/cli@19.6.1(@types/node@26.6.12)(typescript@5.7.3)':
     dependencies:
       '@commitlint/format': 19.8.1
       '@commitlint/lint': 19.8.1
-      '@commitlint/load': 19.8.1(@types/node@22.10.6)(typescript@5.7.3)
+      '@commitlint/load': 19.8.1(@types/node@26.6.12)(typescript@5.7.3)
       '@commitlint/read': 19.8.1
       '@commitlint/types': 19.8.1
       tinyexec: 0.3.2
@@ -2526,7 +2526,7 @@ snapshots:
       '@commitlint/rules': 19.8.1
       '@commitlint/types': 19.8.1
 
-  '@commitlint/load@19.8.1(@types/node@22.10.6)(typescript@5.7.3)':
+  '@commitlint/load@19.8.1(@types/node@26.6.12)(typescript@5.7.3)':
     dependencies:
       '@commitlint/config-validator': 19.8.1
       '@commitlint/execute-rule': 19.8.1
@@ -2534,7 +2534,7 @@ snapshots:
       '@commitlint/types': 19.8.1
       chalk: 5.6.2
       cosmiconfig: 9.0.2(typescript@5.7.3)
-      cosmiconfig-typescript-loader: 6.3.0(@types/node@22.10.6)(cosmiconfig@9.0.2(typescript@5.7.3))(typescript@5.7.3)
+      cosmiconfig-typescript-loader: 6.3.0(@types/node@26.6.12)(cosmiconfig@9.0.2(typescript@5.7.3))(typescript@5.7.3)
       lodash.isplainobject: 4.0.6
       lodash.merge: 4.6.2
       lodash.uniq: 4.5.0
@@ -3120,7 +3120,7 @@ snapshots:
 
   '@types/conventional-commits-parser@5.0.2':
     dependencies:
-      '@types/node': 22.10.6
+      '@types/node': 26.6.12
 
   '@types/deep-eql@4.0.2': {}
 
@@ -3128,9 +3128,9 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/node@22.10.6':
+  '@types/node@26.6.12':
     dependencies:
-      undici-types: 6.20.0
+      undici-types: 8.9.0
 
   '@types/react-dom@19.2.4(@types/react@19.2.18)':
     dependencies:
@@ -3229,7 +3229,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.1
-      vitest: 4.1.10(@types/node@22.10.6)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
+      vitest: 4.1.10(@types/node@26.6.12)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
 
   '@vitest/expect@4.1.10':
     dependencies:
@@ -3240,13 +3240,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.1
 
-  '@vitest/mocker@4.1.10(vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))':
+  '@vitest/mocker@4.1.10(vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))':
     dependencies:
       '@vitest/spy': 4.1.10
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1)
+      vite: 7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1)
 
   '@vitest/pretty-format@4.1.10':
     dependencies:
@@ -3406,9 +3406,9 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  cosmiconfig-typescript-loader@6.3.0(@types/node@22.10.6)(cosmiconfig@9.0.2(typescript@5.7.3))(typescript@5.7.3):
+  cosmiconfig-typescript-loader@6.3.0(@types/node@26.6.12)(cosmiconfig@9.0.2(typescript@5.7.3))(typescript@5.7.3):
     dependencies:
-      '@types/node': 22.10.6
+      '@types/node': 26.6.12
       cosmiconfig: 9.0.2(typescript@5.7.3)
       jiti: 2.6.1
       typescript: 5.7.3
@@ -3909,13 +3909,13 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next-auth@5.0.0-beta.32(next@16.5.1(@types/node@22.10.6)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8):
+  next-auth@5.0.0-beta.32(next@16.5.1(@types/node@26.6.12)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8):
     dependencies:
       '@auth/core': 0.41.3
-      next: 16.5.1(@types/node@22.10.6)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      next: 16.5.1(@types/node@26.6.12)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react: 19.2.8
 
-  next@16.5.1(@types/node@22.10.6)(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
+  next@16.5.1(@types/node@26.6.12)(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
     dependencies:
       '@next/env': 16.5.1
       '@next/safe-image-optimization': 0.0.5
@@ -3935,7 +3935,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 16.5.1
       '@next/swc-win32-arm64-msvc': 16.5.1
       '@next/swc-win32-x64-msvc': 16.5.1
-      sharp: 0.35.6(@types/node@22.10.6)
+      sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@babel/core'
       - '@next/safe-image-optimization-wasm32'
@@ -4115,7 +4115,7 @@ snapshots:
 
   semver@7.8.6: {}
 
-  sharp@0.35.6(@types/node@22.10.6):
+  sharp@0.35.6(@types/node@26.6.12):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -4146,7 +4146,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.6
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
-      '@types/node': 22.10.6
+      '@types/node': 26.6.12
     optional: true
 
   shebang-command@2.0.0:
@@ -4290,7 +4290,7 @@ snapshots:
 
   typescript@5.7.3: {}
 
-  undici-types@6.20.0: {}
+  undici-types@8.9.0: {}
 
   undici@8.14.1: {}
 
@@ -4300,7 +4300,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1):
+  vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -4309,16 +4309,16 @@ snapshots:
       rollup: 4.71.0
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 22.10.6
+      '@types/node': 26.6.12
       fsevents: 2.3.3
       jiti: 2.6.1
       tsx: 4.19.2
       yaml: 2.6.1
 
-  vitest@4.1.10(@types/node@22.10.6)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1)):
+  vitest@4.1.10(@types/node@26.6.12)(@vitest/coverage-v8@4.1.10)(vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1)):
     dependencies:
       '@vitest/expect': 4.1.10
-      '@vitest/mocker': 4.1.10(vite@7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
+      '@vitest/mocker': 4.1.10(vite@7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1))
       '@vitest/pretty-format': 4.1.10
       '@vitest/runner': 4.1.10
       '@vitest/snapshot': 4.1.10
@@ -4335,10 +4335,10 @@ snapshots:
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.1
-      vite: 7.3.8(@types/node@22.10.6)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1)
+      vite: 7.3.8(@types/node@26.6.12)(jiti@2.6.1)(tsx@4.19.2)(yaml@2.6.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 22.10.6
+      '@types/node': 26.6.12
       '@vitest/coverage-v8': 4.1.10(vitest@4.1.10)
     transitivePeerDependencies:
       - msw
